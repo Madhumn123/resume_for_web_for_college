@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bio-Data - Madhu M N</title>
+  <meta name="description" content="Resume, projects and bio-data of Madhu M N, Computer Science student in Mysuru.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="projects.html">Projects</a>
+    <a href="biodata.html">Bio-Data</a>
+    <button id="theme" type="button">Dark mode</button>
+  </nav>
+  <main id="main">
+    <h1>Bio-Data</h1>
+    <table>
+      <tr><th>Name</th><td>Madhu M N</td></tr>
+      <tr><th>USN</th><td>4PQ24CS016</td></tr>
+      <tr><th>Branch</th><td>Computer Science and Engineering</td></tr>
+      <tr><th>Location</th><td>Mysuru, Karnataka</td></tr>
+      <tr><th>Languages Known</th><td>Kannada, English</td></tr>
+      <tr><th>Hobbies</th><td>Coding, learning new AI tools, reading books, problem solving</td></tr>
+    </table>
+    <h2 id="talk">Say hello</h2>
+    <p>Have a question or an opportunity? Send me a message.</p>
+    <form id="contact" novalidate>
+      <label for="name">Your name</label>
+      <input id="name" placeholder="Your name" aria-label="Your name">
+      <label for="email">Your email</label>
+      <input id="email" type="email" placeholder="Your email" aria-label="Your email">
+      <label for="message">Message</label>
+      <textarea id="message" rows="3" placeholder="Message" aria-label="Message"></textarea>
+      <button type="submit">Send by email</button>
+      <p id="status" role="status"></p>
+    </form>
+  </main>
+  <footer>&copy; <span id="year"></span> Madhu M N</footer>
+  <script src="script.js"></script>
+</body>
+</html>
