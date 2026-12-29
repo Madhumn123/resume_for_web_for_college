@@ -9,35 +9,54 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="resume.html">Resume</a>
-    <a href="projects.html">Projects</a>
-    <a href="biodata.html">Bio-Data</a>
-    <button id="theme" type="button">Dark mode</button>
-  </nav>
-  <main id="main">
-    <h1>Projects</h1>
-    <div class="grid">
-      <article class="card">
-        <h2>Weather App</h2>
-        <p class="tag">HTML, CSS, JavaScript</p>
-        <p>Search for a city to see its temperature and weather conditions.</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="Madhu M N, home"><span class="brand-mark">MN</span><span>Madhu M N</span></a>
+      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="nav-links"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Toggle menu</span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a><a href="resume.html">Resume</a><a href="projects.html">Projects</a><a href="biodata.html">Bio-data</a>
+      </div>
+      <button class="theme-button" id="theme" type="button" aria-label="Switch to dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.64 5.64l1.42 1.42M16.94 16.94l1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg></button>
+    </nav>
+  </header>
+  <main id="main" class="page-shell">
+    <div class="page-heading">
+      <p class="eyebrow">Selected work</p>
+      <h1 class="cinematic-heading">Selected <span>projects.</span></h1>
+      <p>Small, focused applications built to practice clean interfaces and useful software.</p>
+    </div>
+    <div class="project-grid">
+      <article class="project-card">
+        <div class="project-number project-weather"><span>01</span><div class="project-orb"></div></div>
+        <div class="project-content">
+          <p class="project-type">Web application</p>
+          <h2>Weather App</h2>
+          <p>Search for a city to see its temperature and weather conditions through a clear, responsive interface.</p>
+          <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </div>
       </article>
-      <article class="card">
-        <h2>To-Do List App</h2>
-        <p class="tag">HTML, CSS, JavaScript</p>
-        <p>Add and delete daily tasks in a clean, responsive interface.</p>
+      <article class="project-card">
+        <div class="project-number project-todo"><span>02</span><div class="project-orb"></div></div>
+        <div class="project-content">
+          <p class="project-type">Web application</p>
+          <h2>To-Do List App</h2>
+          <p>Add, complete, and delete daily tasks with an interface designed for quick everyday use.</p>
+          <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </div>
       </article>
-      <article class="card">
-        <h2>Student Management System</h2>
-        <p class="tag">Python, SQL</p>
-        <p>Add, update, delete and view student records in a database.</p>
+      <article class="project-card">
+        <div class="project-number project-database"><span>03</span><div class="project-orb"></div></div>
+        <div class="project-content">
+          <p class="project-type">Database application</p>
+          <h2>Student Management System</h2>
+          <p>Create, update, delete, and review student records using a structured database workflow.</p>
+          <div class="tag-list"><span>Python</span><span>SQL</span></div>
+        </div>
       </article>
     </div>
   </main>
-  <footer>&copy; <span id="year"></span> Madhu M N</footer>
+  <footer class="site-footer"><p>&copy; <span id="year"></span> Madhu M N</p></footer>
   <script src="script.js"></script>
 </body>
 </html>

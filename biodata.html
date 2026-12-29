@@ -9,38 +9,43 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="resume.html">Resume</a>
-    <a href="projects.html">Projects</a>
-    <a href="biodata.html">Bio-Data</a>
-    <button id="theme" type="button">Dark mode</button>
-  </nav>
-  <main id="main">
-    <h1>Bio-Data</h1>
-    <table>
-      <tr><th>Name</th><td>Madhu M N</td></tr>
-      <tr><th>USN</th><td>4PQ24CS016</td></tr>
-      <tr><th>Branch</th><td>Computer Science and Engineering</td></tr>
-      <tr><th>Location</th><td>Mysuru, Karnataka</td></tr>
-      <tr><th>Languages Known</th><td>Kannada, English</td></tr>
-      <tr><th>Hobbies</th><td>Coding, learning new AI tools, reading books, problem solving</td></tr>
-    </table>
-    <h2 id="talk">Say hello</h2>
-    <p>Have a question or an opportunity? Send me a message.</p>
-    <form id="contact" novalidate>
-      <label for="name">Your name</label>
-      <input id="name" placeholder="Your name" aria-label="Your name">
-      <label for="email">Your email</label>
-      <input id="email" type="email" placeholder="Your email" aria-label="Your email">
-      <label for="message">Message</label>
-      <textarea id="message" rows="3" placeholder="Message" aria-label="Message"></textarea>
-      <button type="submit">Send by email</button>
-      <p id="status" role="status"></p>
-    </form>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="Madhu M N, home"><span class="brand-mark">MN</span><span>Madhu M N</span></a>
+      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="nav-links"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Toggle menu</span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a><a href="resume.html">Resume</a><a href="projects.html">Projects</a><a href="biodata.html">Bio-data</a>
+      </div>
+      <button class="theme-button" id="theme" type="button" aria-label="Switch to dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.64 5.64l1.42 1.42M16.94 16.94l1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg></button>
+    </nav>
+  </header>
+  <main id="main" class="page-shell">
+    <div class="page-heading"><p class="eyebrow">Profile &amp; contact</p><h1 class="cinematic-heading">Bio-<span>data.</span></h1></div>
+    <div class="bio-layout">
+      <section class="bio-card" aria-label="Personal details">
+        <dl class="bio-list">
+          <div><dt>Name</dt><dd>Madhu M N</dd></div>
+          <div><dt>USN</dt><dd>4PQ24CS016</dd></div>
+          <div><dt>Branch</dt><dd>Computer Science and Engineering</dd></div>
+          <div><dt>Location</dt><dd>Mysuru, Karnataka</dd></div>
+          <div><dt>Languages</dt><dd>Kannada, English</dd></div>
+          <div><dt>Hobbies</dt><dd>Coding, learning new AI tools, reading books, problem solving</dd></div>
+        </dl>
+      </section>
+      <section class="contact-card" aria-labelledby="talk">
+        <p class="eyebrow">Get in touch</p><h2 id="talk">Say hello</h2><p class="contact-intro">Have a question or an opportunity? Send a message and continue in your email app.</p>
+        <form id="contact" novalidate>
+          <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" placeholder="Your name"></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="How can I help?"></textarea></div>
+          <button class="button button-primary" type="submit">Send by email</button>
+          <p id="status" class="form-status" role="status"></p>
+        </form>
+      </section>
+    </div>
   </main>
-  <footer>&copy; <span id="year"></span> Madhu M N</footer>
+  <footer class="site-footer"><p>&copy; <span id="year"></span> Madhu M N</p></footer>
   <script src="script.js"></script>
 </body>
 </html>

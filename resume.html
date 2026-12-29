@@ -9,47 +9,49 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="resume.html">Resume</a>
-    <a href="projects.html">Projects</a>
-    <a href="biodata.html">Bio-Data</a>
-    <button id="theme" type="button">Dark mode</button>
-  </nav>
-  <main id="main">
-    <h1>Resume</h1>
-    <p>Email: madhumnengineering@gmail.com<br>
-       <a href="https://github.com/Madhumn123">GitHub</a> |
-       <a href="https://www.linkedin.com/in/madhu-m-n-">LinkedIn</a></p>
-    <h2>Professional Summary</h2>
-    <p>I’m a Computer Science Engineering student who likes software and web
-       development. I work with Python, SQL, HTML and CSS.</p>
-    <h2>Education</h2>
-    <table>
-      <tr><th>Course</th><th>Institution</th><th>Score</th></tr>
-      <tr><td>B.E. (CSE)</td><td>Seshadripuram Institute of Technology</td>
-          <td>CGPA 8.09 (Sem 1-3)</td></tr>
-      <tr><td>PUC</td><td>Seshadripuram PU College</td><td>89.5%</td></tr>
-      <tr><td>SSLC</td><td>Siddeshwara High School</td><td>85.92%</td></tr>
-    </table>
-    <h2>Skills</h2>
-    <ul><li>Languages and database: Python, SQL</li><li>Frontend: HTML, CSS</li>
-      <li>Tools: Git, VS Code</li><li>Platforms: NxtWave, LeetCode, HackerRank</li></ul>
-    <h2>Projects</h2>
-    <p><b>Weather App</b> (HTML, CSS, JavaScript) - city search with temperature and conditions.</p>
-    <p><b>To-Do List App</b> (HTML, CSS, JavaScript) - add and delete daily tasks.</p>
-    <p><b>Student Management System</b> (Python, SQL) - add, update, delete and view records.</p>
-    <h2>Certifications</h2>
-    <ul><li>Python Fundamentals - Infosys Springboard</li>
-      <li>Introduction to Databases (SQL) - NxtWave CCBP 4.0</li>
-      <li>Build Your Own Static Website - NxtWave CCBP 4.0</li>
-      <li>Build Your Own Responsive Website - NxtWave CCBP 4.0</li></ul>
-    <h2>Competition</h2>
-    <p>Big Hack, Acharya Institutes (Tech Habba 2025) - team hackathon participant.</p>
-    <button id="print">Print / Save as PDF</button>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="Madhu M N, home"><span class="brand-mark">MN</span><span>Madhu M N</span></a>
+      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="nav-links"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Toggle menu</span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a><a href="resume.html">Resume</a><a href="projects.html">Projects</a><a href="biodata.html">Bio-data</a>
+      </div>
+      <button class="theme-button" id="theme" type="button" aria-label="Switch to dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.64 5.64l1.42 1.42M16.94 16.94l1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg></button>
+    </nav>
+  </header>
+  <main id="main" class="resume-shell">
+    <header class="resume-header">
+      <div><p class="eyebrow">Curriculum vitae</p><h1 class="cinematic-heading">Madhu <span>M N</span></h1><p>Computer Science Engineering student</p></div>
+      <div class="resume-actions"><button class="button button-secondary" id="print" type="button">Save as PDF</button></div>
+      <div class="resume-contact">
+        <a href="mailto:madhumnengineering@gmail.com">madhumnengineering@gmail.com</a>
+        <a href="https://github.com/Madhumn123" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/madhu-m-n-" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </header>
+    <div class="resume-layout">
+      <div class="resume-main">
+        <section class="resume-section"><h2>Professional summary</h2><p>I’m a Computer Science Engineering student with an interest in software and web development. I build practical projects using Python, SQL, HTML, and CSS.</p></section>
+        <section class="resume-section"><h2>Education</h2>
+          <div class="timeline-item"><div><h3>B.E. in Computer Science &amp; Engineering</h3><p>Seshadripuram Institute of Technology</p></div><div class="timeline-meta"><strong>CGPA 8.09</strong><span>Semesters 1–3</span></div></div>
+          <div class="timeline-item"><div><h3>Pre-University Course</h3><p>Seshadripuram PU College</p></div><div class="timeline-meta"><strong>89.5%</strong></div></div>
+          <div class="timeline-item"><div><h3>SSLC</h3><p>Siddeshwara High School</p></div><div class="timeline-meta"><strong>85.92%</strong></div></div>
+        </section>
+        <section class="resume-section"><h2>Projects</h2>
+          <div class="resume-project"><h3>Weather App</h3><p>City search with temperature and current conditions. <span>HTML, CSS, JavaScript</span></p></div>
+          <div class="resume-project"><h3>To-Do List App</h3><p>Add and delete daily tasks in a responsive interface. <span>HTML, CSS, JavaScript</span></p></div>
+          <div class="resume-project"><h3>Student Management System</h3><p>Create, update, delete, and view student records. <span>Python, SQL</span></p></div>
+        </section>
+      </div>
+      <aside class="resume-sidebar">
+        <section class="resume-section"><h2>Skills</h2><div class="skill-list"><span>Python</span><span>SQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span><span>VS Code</span></div></section>
+        <section class="resume-section"><h2>Certifications</h2><ul class="clean-list"><li>Python Fundamentals — Infosys Springboard</li><li>Introduction to Databases — NxtWave CCBP 4.0</li><li>Build Your Own Static Website — NxtWave CCBP 4.0</li><li>Build Your Own Responsive Website — NxtWave CCBP 4.0</li></ul></section>
+        <section class="resume-section"><h2>Competition</h2><p><strong>Big Hack</strong><br>Acharya Institutes, Tech Habba 2025<br>Team hackathon participant</p></section>
+      </aside>
+    </div>
   </main>
-  <footer>&copy; <span id="year"></span> Madhu M N</footer>
+  <footer class="site-footer"><p>&copy; <span id="year"></span> Madhu M N</p></footer>
   <script src="script.js"></script>
 </body>
 </html>
